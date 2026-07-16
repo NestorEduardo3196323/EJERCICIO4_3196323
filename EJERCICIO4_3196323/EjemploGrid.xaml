@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EJERCICIO4_3196323.EjemploGrid"
+             Title="EjemploGrid">
+    <VerticalStackLayout Padding="10" Spacing="15">
+
+        <Label 
+            Text="Ejemplo brainrots"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            FontSize="Subtitle"
+            FontAttributes="Bold" />
+
+        <Grid RowSpacing="6" ColumnSpacing="6" HeightRequest="212">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="100"/>
+                <RowDefinition Height="100"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Image Source="tuntun.jpg" Grid.Row="0" Grid.Column="0" Aspect="Fill"/>
+            <Image Source="cupuchino.jpg" Grid.Row="0" Grid.Column="1" Aspect="Fill"/>
+            <Image Source="banana.jpg" Grid.Row="1" Grid.Column="0" Aspect="Fill"/>
+            <Image Source="cocodrilo.jpg" Grid.Row="1" Grid.Column="1" Aspect="Fill"/>
+        </Grid>
+
+        <Label Text="Hola soy tralalero"
+               HorizontalOptions="Center"
+               VerticalOptions="Center"
+               FontSize="Subtitle"
+               FontAttributes="Bold" />
+
+    </VerticalStackLayout>
+</ContentPage>
